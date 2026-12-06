@@ -7,6 +7,7 @@ void end(void);
 struct Triangle;
 SDL_Vertex create_green_vertex(int posX, int posY);
 struct Triangle create_green_triangle(int posX, int posY, int width, int height);
+void move_triangle(struct Triangle* tr, int x, int y);
 
 int init(void) {
 	int success = SDL_Init(SDL_INIT_VIDEO);
@@ -47,6 +48,15 @@ struct Triangle create_green_triangle(int posX, int posY, int width, int height)
 	return tr;
 }
 
+void move_triangle(struct Triangle* tr, int x, int y) {
+	tr->v0.position.x += x;
+	tr->v0.position.y += y;
+	tr->v1.position.x += x;
+	tr->v1.position.y += y;
+	tr->v2.position.x += x;
+	tr->v2.position.y += y;
+}
+
 int main(int argc, char *argv[])
 {
     if (!init()) {
@@ -67,8 +77,15 @@ int main(int argc, char *argv[])
 	while(!quit) {
 		while(SDL_PollEvent(&ev)) {
 			if (ev.type == SDL_EVENT_QUIT) quit = 1;
+			else if (ev.type == SDL_EVENT_KEY_DOWN) {
+				if (ev.key.scancode == SDL_SCANCODE_RIGHT) {
+					move_triangle(&tr, 20, 0);
+				}
+			}
 		}
+	
 		
+	
 		SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
 		SDL_RenderClear(renderer);
 		SDL_RenderGeometry(renderer, NULL, (SDL_Vertex*)&tr, 3, NULL, 0);

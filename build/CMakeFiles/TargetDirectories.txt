@@ -1,0 +1,3 @@
+D:/Programming/C/SDL_Learning/build/CMakeFiles/MyGame.dir
+D:/Programming/C/SDL_Learning/build/CMakeFiles/ALL_BUILD.dir
+D:/Programming/C/SDL_Learning/build/CMakeFiles/ZERO_CHECK.dir

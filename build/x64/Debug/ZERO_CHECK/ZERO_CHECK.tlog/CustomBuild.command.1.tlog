@@ -1,6 +1,6 @@
-^D:\PROGRAMMING\C\SDL_LEARNING\BUILD\CMAKEFILES\89A55BCEB79902EE61A7AFF636CE027F\GENERATE.STAMP.RULE
+^D:\IS-251\C\SDL_LEARNING\SDL_TEST\BUILD\CMAKEFILES\5109B8E315A1FE83924C6CD81F1CF207\GENERATE.STAMP.RULE
 setlocal
-C:\Users\PC\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\cmake\data\bin\cmake.exe -SD:/Programming/C/SDL_Learning -BD:/Programming/C/SDL_Learning/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/C/SDL_Learning/build/MySDL3Project.sln
+C:\Users\Студент\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/IS-251/C/SDL_Learning/SDL_Test -BD:/IS-251/C/SDL_Learning/SDL_Test/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/IS-251/C/SDL_Learning/SDL_Test/build/MySDL3Project.sln
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
